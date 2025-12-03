@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete Your Hitch2Go Account</title>
+    <style>
+        :root {
+            --color-white: rgba(255, 255, 255, 1);
+            --color-cream-50: rgba(252, 252, 249, 1);
+            --color-gray-200: rgba(245, 245, 245, 1);
+            --color-gray-300: rgba(167, 169, 169, 1);
+            --color-slate-500: rgba(98, 108, 113, 1);
+            --color-charcoal-700: rgba(31, 33, 33, 1);
+            --color-charcoal-800: rgba(38, 40, 40, 1);
+            --color-slate-900: rgba(19, 52, 59, 1);
+            --color-teal-300: rgba(50, 184, 198, 1);
+            --color-teal-500: rgba(33, 128, 141, 1);
+            --color-teal-600: rgba(29, 116, 128, 1);
+            --color-red-400: rgba(255, 84, 89, 1);
+            --color-red-500: rgba(192, 21, 47, 1);
+            --color-orange-500: rgba(168, 75, 47, 1);
+
+            --color-background: var(--color-cream-50);
+            --color-surface: var(--color-white);
+            --color-text: var(--color-slate-900);
+            --color-text-secondary: var(--color-slate-500);
+            --color-primary: var(--color-teal-500);
+            --color-primary-hover: var(--color-teal-600);
+            --color-border: rgba(94, 82, 64, 0.2);
+            --color-error: var(--color-red-500);
+            --color-success: var(--color-teal-500);
+            --color-warning: var(--color-orange-500);
+            --color-focus-ring: rgba(33, 128, 141, 0.4);
+            --color-btn-primary-text: var(--color-white);
+
+            --font-family-base: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            --font-family-mono: 'Courier New', monospace;
+            --font-size-base: 14px;
+            --font-size-sm: 12px;
+            --font-size-lg: 16px;
+            --font-size-xl: 18px;
+            --font-size-2xl: 20px;
+            --font-size-3xl: 24px;
+            --font-weight-normal: 400;
+            --font-weight-medium: 500;
+            --font-weight-semibold: 550;
+            --font-weight-bold: 600;
+
+            --space-4: 4px;
+            --space-6: 6px;
+            --space-8: 8px;
+            --space-12: 12px;
+            --space-16: 16px;
+            --space-20: 20px;
+            --space-24: 24px;
+            --space-32: 32px;
+
+            --radius-base: 8px;
+            --radius-lg: 12px;
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.04);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.04);
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --color-background: var(--color-charcoal-700);
+                --color-surface: var(--color-charcoal-800);
+                --color-text: var(--color-gray-200);
+                --color-text-secondary: rgba(167, 169, 169, 0.7);
+                --color-primary: var(--color-teal-300);
+                --color-primary-hover: var(--color-teal-400);
+                --color-border: rgba(119, 124, 124, 0.3);
+                --color-error: var(--color-red-400);
+                --color-success: var(--color-teal-300);
+                --color-btn-primary-text: var(--color-slate-900);
+            }
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            font-size: var(--font-size-base);
+            font-family: var(--font-family-base);
+            line-height: 1.5;
+            color: var(--color-text);
+        }
+
+        body {
+            background-color: var(--color-background);
+            color: var(--color-text);
+            padding: var(--space-16);
+            transition: background-color 0.2s, color 0.2s;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        header {
+            margin-bottom: var(--space-32);
+            border-bottom: 2px solid var(--color-border);
+            padding-bottom: var(--space-20);
+        }
+
+        .logo {
+            font-size: var(--font-size-2xl);
+            font-weight: var(--font-weight-bold);
+            color: var(--color-primary);
+            margin-bottom: var(--space-16);
+        }
+
+        h1 {
+            font-size: var(--font-size-3xl);
+            font-weight: var(--font-weight-bold);
+            margin-bottom: var(--space-12);
+            color: var(--color-text);
+        }
+
+        h2 {
+            font-size: var(--font-size-2xl);
+            font-weight: var(--font-weight-semibold);
+            margin-top: var(--space-24);
+            margin-bottom: var(--space-12);
+            color: var(--color-text);
+        }
+
+        h3 {
+            font-size: var(--font-size-lg);
+            font-weight: var(--font-weight-semibold);
+            margin-top: var(--space-16);
+            margin-bottom: var(--space-8);
+            color: var(--color-text);
+        }
+
+        p {
+            margin-bottom: var(--space-12);
+            color: var(--color-text);
+            line-height: 1.6;
+        }
+
+        .intro-section {
+            background-color: var(--color-surface);
+            padding: var(--space-20);
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--color-border);
+            margin-bottom: var(--space-24);
+        }
+
+        .intro-section p {
+            margin-bottom: var(--space-8);
+        }
+
+        .intro-section p:last-child {
+            margin-bottom: 0;
+        }
+
+        .info-box {
+            background-color: rgba(33, 128, 141, 0.08);
+            border-left: 4px solid var(--color-primary);
+            padding: var(--space-16);
+            margin: var(--space-20) 0;
+            border-radius: var(--radius-base);
+        }
+
+        .info-box h3 {
+            margin-top: 0;
+            color: var(--color-primary);
+        }
+
+        .warning-box {
+            background-color: rgba(255, 84, 89, 0.08);
+            border-left: 4px solid var(--color-error);
+            padding: var(--space-16);
+            margin: var(--space-20) 0;
+            border-radius: var(--radius-base);
+        }
+
+        .warning-box h3 {
+            margin-top: 0;
+            color: var(--color-error);
+        }
+
+        ol, ul {
+            margin-bottom: var(--space-16);
+            padding-left: var(--space-24);
+        }
+
+        li {
+            margin-bottom: var(--space-8);
+            line-height: 1.6;
+        }
+
+        li:last-child {
+            margin-bottom: 0;
+        }
+
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: var(--space-20) 0;
+            background-color: var(--color-surface);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-base);
+            overflow: hidden;
+        }
+
+        .data-table thead {
+            background-color: rgba(33, 128, 141, 0.1);
+        }
+
+        .data-table th {
+            padding: var(--space-12) var(--space-16);
+            text-align: left;
+            font-weight: var(--font-weight-bold);
+            color: var(--color-text);
+            border-bottom: 2px solid var(--color-border);
+        }
+
+        .data-table td {
+            padding: var(--space-12) var(--space-16);
+            border-bottom: 1px solid var(--color-border);
+        }
+
+        .data-table tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        .deleted-badge {
+            display: inline-block;
+            background-color: rgba(192, 21, 47, 0.15);
+            color: var(--color-error);
+            padding: var(--space-4) var(--space-8);
+            border-radius: var(--radius-base);
+            font-size: var(--font-size-sm);
+            font-weight: var(--font-weight-medium);
+        }
+
+        .retained-badge {
+            display: inline-block;
+            background-color: rgba(168, 75, 47, 0.15);
+            color: var(--color-warning);
+            padding: var(--space-4) var(--space-8);
+            border-radius: var(--radius-base);
+            font-size: var(--font-size-sm);
+            font-weight: var(--font-weight-medium);
+        }
+
+        .action-section {
+            background-color: var(--color-surface);
+            padding: var(--space-24);
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--color-border);
+            margin-top: var(--space-32);
+            text-align: center;
+        }
+
+        .action-section h2 {
+            margin-top: 0;
+        }
+
+        .button-group {
+            display: flex;
+            gap: var(--space-12);
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: var(--space-20);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: var(--space-12) var(--space-24);
+            border-radius: var(--radius-base);
+            font-size: var(--font-size-lg);
+            font-weight: var(--font-weight-medium);
+            cursor: pointer;
+            border: none;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .btn:focus-visible {
+            outline: none;
+            box-shadow: 0 0 0 3px var(--color-focus-ring);
+        }
+
+        .btn--primary {
+            background-color: var(--color-primary);
+            color: var(--color-btn-primary-text);
+        }
+
+        .btn--primary:hover {
+            background-color: var(--color-primary-hover);
+        }
+
+        .btn--primary:active {
+            opacity: 0.9;
+        }
+
+        .btn--secondary {
+            background-color: transparent;
+            color: var(--color-primary);
+            border: 2px solid var(--color-border);
+        }
+
+        .btn--secondary:hover {
+            background-color: rgba(33, 128, 141, 0.08);
+        }
+
+        .btn--danger {
+            background-color: var(--color-error);
+            color: var(--color-white);
+        }
+
+        .btn--danger:hover {
+            background-color: rgba(192, 21, 47, 0.9);
+        }
+
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-overlay.active {
+            display: flex;
+        }
+
+        .modal {
+            background-color: var(--color-surface);
+            border-radius: var(--radius-lg);
+            padding: var(--space-24);
+            max-width: 400px;
+            width: 90%;
+            box-shadow: var(--shadow-md);
+            animation: slideIn 0.3s ease;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .modal h3 {
+            margin-top: 0;
+            color: var(--color-error);
+        }
+
+        .modal p {
+            margin-bottom: var(--space-16);
+            color: var(--color-text-secondary);
+        }
+
+        .form-group {
+            margin-bottom: var(--space-16);
+            text-align: left;
+        }
+
+        label {
+            display: block;
+            margin-bottom: var(--space-8);
+            font-weight: var(--font-weight-medium);
+            color: var(--color-text);
+            font-size: var(--font-size-sm);
+        }
+
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            width: 100%;
+            padding: var(--space-12);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-base);
+            font-size: var(--font-size-base);
+            font-family: var(--font-family-base);
+            background-color: var(--color-background);
+            color: var(--color-text);
+            transition: border-color 0.2s;
+        }
+
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        textarea:focus {
+            outline: none;
+            border-color: var(--color-primary);
+            box-shadow: 0 0 0 3px var(--color-focus-ring);
+        }
+
+        .checkbox-group {
+            display: flex;
+            align-items: flex-start;
+            gap: var(--space-8);
+            margin-bottom: var(--space-16);
+        }
+
+        input[type="checkbox"] {
+            margin-top: var(--space-4);
+            cursor: pointer;
+            width: 18px;
+            height: 18px;
+        }
+
+        .checkbox-label {
+            flex: 1;
+            margin-bottom: 0;
+            font-size: var(--font-size-base);
+        }
+
+        .footer-section {
+            margin-top: var(--space-32);
+            padding-top: var(--space-20);
+            border-top: 1px solid var(--color-border);
+            font-size: var(--font-size-sm);
+            color: var(--color-text-secondary);
+        }
+
+        .contact-info {
+            background-color: var(--color-surface);
+            padding: var(--space-16);
+            border-radius: var(--radius-base);
+            margin-top: var(--space-16);
+        }
+
+        .contact-info p {
+            margin-bottom: var(--space-8);
+        }
+
+        .contact-info a {
+            color: var(--color-primary);
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: var(--space-12);
+            }
+
+            h1 {
+                font-size: var(--font-size-2xl);
+            }
+
+            h2 {
+                font-size: var(--font-size-xl);
+            }
+
+            .button-group {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+            }
+
+            .data-table {
+                font-size: var(--font-size-sm);
+            }
+
+            .data-table th,
+            .data-table td {
+                padding: var(--space-8) var(--space-12);
+            }
+        }
+
+        .success-message {
+            display: none;
+            background-color: rgba(33, 128, 141, 0.15);
+            border: 1px solid var(--color-success);
+            color: var(--color-success);
+            padding: var(--space-16);
+            border-radius: var(--radius-base);
+            margin-bottom: var(--space-20);
+        }
+
+        .success-message.active {
+            display: block;
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">HitchGO</div>
+            <h1>Delete Your HitchGO Account</h1>
+        </header>
+
+        <main>
+            <!-- Intro Section -->
+            <section class="intro-section">
+                <p><strong>Your Data, Your Rights</strong></p>
+                <p>At HitchGO, we respect your privacy and your right to control your personal data. If you decide that HitchGO is no longer the right fit for you, we provide a straightforward process to delete your account and associated data.</p>
+                <p>This page explains exactly what happens when you delete your account, which data will be removed, and what information we may need to retain for legal or operational purposes.</p>
+            </section>
+
+            <!-- Important Info -->
+            <section class="info-box">
+                <h3>⚠️ Important Before You Continue</h3>
+                <p><strong>Account deletion is permanent.</strong> Once you delete your HitchGO account, you will lose access to:</p>
+                <ul>
+                    <li>Your delivery history</li>
+                    <li>Your saved addresses and preferences</li>
+                    <li>Any active deliveries or pending orders</li>
+                    <li>Your rating and review history</li>
+                    <li>Your wallet balance or credits</li>
+                </ul>
+                <p>We recommend downloading any important data before proceeding with deletion.</p>
+            </section>
+
+            <!-- Steps Section -->
+            <h2>How to Delete Your Account</h2>
+            <p>Follow these simple steps to delete your Hitch2Go account:</p>
+
+            <ol>
+                <li><strong>Log into your account:</strong> Visit the HitchGO app or website and log in with your credentials.</li>
+                <li><strong>Navigate to Settings:</strong> Go to your Profile or Account Settings (usually found in the menu or account icon).</li>
+                <li><strong>Find Delete Account option:</strong> Scroll to the bottom of your Account Settings to find the "Delete Account" or "Close Account" option.</li>
+                <li><strong>Verify your identity:</strong> You may be asked to confirm your email address or provide your password to verify ownership of the account.</li>
+                <li><strong>Review the information:</strong> Carefully read the account deletion notice, which explains what data will be deleted and retained.</li>
+                <li><strong>Confirm deletion:</strong> Click the "Delete Account" button. You may be asked to provide optional feedback about why you&rsquo;re leaving.</li>
+                <li><strong>Receive confirmation email:</strong> Check your email for a confirmation message. Account deletion typically takes effect within 24-48 hours.</li>
+            </ol>
+
+            <div class="warning-box">
+                <h3>📋 Confirmation Email & Recovery Window</h3>
+                <p>After requesting account deletion, you will receive a confirmation email at the address associated with your HitchGO account. If you change your mind within 7 days, you can click the link in that email to cancel the deletion request. After 7 days, deletion becomes irreversible.</p>
+            </div>
+
+            <!-- Data Deletion Section -->
+            <h2>What Happens to Your Data?</h2>
+            <p>HitchGO takes your privacy seriously. The table below outlines what data will be deleted and what will be retained, along with the reason for retention:</p>
+
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Data Type</th>
+                        <th>Action</th>
+                        <th>Reason</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Personal Information (Name, Email, Phone, Address)</td>
+                        <td><span class="deleted-badge">DELETED</span></td>
+                        <td>Permanently removed from active systems within 24-48 hours</td>
+                    </tr>
+                    <tr>
+                        <td>Password & Login Credentials</td>
+                        <td><span class="deleted-badge">DELETED</span></td>
+                        <td>Permanently removed for security purposes</td>
+                    </tr>
+                    <tr>
+                        <td>Delivery History</td>
+                        <td><span class="deleted-badge">DELETED</span></td>
+                        <td>Your trip records are anonymized after 90 days</td>
+                    </tr>
+                    <tr>
+                        <td>Payment Methods</td>
+                        <td><span class="deleted-badge">DELETED</span></td>
+                        <td>Card and payment information securely removed</td>
+                    </tr>
+                    <tr>
+                        <td>Profile Information & Preferences</td>
+                        <td><span class="deleted-badge">DELETED</span></td>
+                        <td>Saved addresses, language preferences removed</td>
+                    </tr>
+                    <tr>
+                        <td>Reviews and Ratings</td>
+                        <td><span class="retained-badge">RETAINED (Anonymous)</span></td>
+                        <td>Reviews remain published but dissociated from your account to maintain platform integrity</td>
+                    </tr>
+                    <tr>
+                        <td>Financial Records (Invoices, Transactions)</td>
+                        <td><span class="retained-badge">RETAINED</span></td>
+                        <td>Retained for 7 years per tax and accounting regulations</td>
+                    </tr>
+                    <tr>
+                        <td>Support Tickets and Messages</td>
+                        <td><span class="retained-badge">RETAINED</span></td>
+                        <td>Retained for 2 years to handle disputes or refund requests</td>
+                    </tr>
+                    <tr>
+                        <td>Safety and Fraud Prevention Logs</td>
+                        <td><span class="retained-badge">RETAINED</span></td>
+                        <td>Retained for 3 years for security and compliance purposes</td>
+                    </tr>
+                    <tr>
+                        <td>Backup Data</td>
+                        <td><span class="retained-badge">RETAINED (Temporarily)</span></td>
+                        <td>Deleted within 30 days from system backups</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- Data Retention Section -->
+            <h2>Data Retention Periods</h2>
+            <p>Here&rsquo;s a detailed breakdown of how long we retain different categories of data after account deletion:</p>
+
+            <ul>
+                <li><strong>Deleted Data:</strong> Permanently removed from active systems within 24-48 hours</li>
+                <li><strong>Financial Records:</strong> Retained for 7 years (per tax requirements and General Data Protection Regulation &ndash; GDPR)</li>
+                <li><strong>Support and Dispute Resolution:</strong> Retained for 2 years to resolve refunds, complaints, or disputes</li>
+                <li><strong>Security and Fraud Prevention Logs:</strong> Retained for 3 years for compliance with payment processing regulations (PCI-DSS)</li>
+                <li><strong>System Backups:</strong> Removed within 30 days from backup systems</li>
+            </ul>
+
+            <div class="info-box">
+                <h3>📜 Legal Compliance</h3>
+                <p>Some data is retained to comply with laws and regulations in the jurisdictions where we operate, including GDPR (General Data Protection Regulation), tax laws, and payment processing standards. These retention periods are legally mandated and apply regardless of your account deletion.</p>
+            </div>
+
+            <!-- Rights Section -->
+            <h2>Your Privacy Rights</h2>
+            <p>You have the following rights regarding your data:</p>
+
+            <ul>
+                <li><strong>Right to Delete:</strong> Request deletion of your personal data (some exceptions apply for legal retention)</li>
+                <li><strong>Right to Access:</strong> Request a copy of all personal data we hold about you</li>
+                <li><strong>Right to Correct:</strong> Request corrections to inaccurate personal data</li>
+                <li><strong>Right to Data Portability:</strong> Request your data in a portable, machine-readable format</li>
+                <li><strong>Right to Withdraw Consent:</strong> Withdraw consent for specific data processing activities</li>
+                <li><strong>Right to Object:</strong> Object to certain types of data processing</li>
+            </ul>
+
+            <!-- Action Section -->
+            <section class="action-section">
+                <h2>Ready to Delete Your Account?</h2>
+                <p>If you have questions or need assistance, please contact our support team before proceeding.</p>
+                <div class="button-group">
+                    <button class="btn btn--secondary" onclick="scrollToTop()">← Back to Top</button>
+                    <button class="btn btn--primary" onclick="openDeleteModal()">Delete My Account</button>
+                </div>
+            </section>
+
+            <!-- Footer Section -->
+            <section class="footer-section">
+                <h3>Need Help?</h3>
+                <p>If you have any questions about the account deletion process or our privacy practices, please reach out to our support team:</p>
+                <div class="contact-info">
+                    <p><strong>Email:</strong> <a href="mailto:hitch2go@gmail.com">hitch2go@gmail.com</a></p>
+                    <p><strong>Phone:</strong> +966 (country code for Saudi Arabia) - See contact page</p>
+                    <p><strong>Privacy Inquiries:</strong> <a href="mailto:hitch2go@gmail.com">hitch2go@gmail.com</a></p>
+                    <p><strong>Data Protection Officer:</strong> <a href="mailto:hitch2go@gmail.com">hitch2go@gmail.com</a></p>
+                </div>
+                <p style="margin-top: var(--space-16); font-size: var(--font-size-sm);">For more information, please review our <a href="https://www.hitch2go.com/privacy-policy">Privacy Policy</a> and <a href="https://www.hitch2go.com/terms-of-service">Terms of Service</a>.</p>
+            </section>
+        </main>
+    </div>
+
+    <!-- Delete Confirmation Modal -->        <div class="modal-overlay" id="deleteModal">
+        <div class="modal">
+            <h3>⚠️ Confirm Account Deletion</h3>
+            <p>This action cannot be undone. Are you absolutely sure you want to delete your HitchGO account and all associated data?</p>
+
+            <div class="form-group">
+                <div class="checkbox-group">
+                    <input type="checkbox" id="understand-permanent" name="understand-permanent">
+                    <label for="understand-permanent" class="checkbox-label">I understand that deletion is permanent and cannot be reversed.</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <div class="checkbox-group">
+                    <input type="checkbox" id="understand-data" name="understand-data">
+                    <label for="understand-data" class="checkbox-label">I understand what data will be deleted and retained as outlined on this page.</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="email-confirm">Confirm your email address:</label>
+                <input type="email" id="email-confirm" placeholder="your.email@example.com" readonly value="">
+            </div>
+
+            <div class="form-group">
+                <label for="password-confirm">Enter your password:</label>
+                <input type="password" id="password-confirm" placeholder="••••••••">
+            </div>
+
+            <div class="form-group">
+                <label for="feedback">Why are you leaving? (Optional)</label>
+                <textarea id="feedback" rows="3" placeholder="Your feedback helps us improve..."></textarea>
+            </div>
+
+            <div class="button-group">
+                <button class="btn btn--secondary" style="flex: 1;" onclick="closeDeleteModal()">Cancel</button>
+                <button class="btn btn--danger" style="flex: 1;" onclick="confirmDelete()">Delete Account</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openDeleteModal() {
+            const modal = document.getElementById('deleteModal');
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeDeleteModal() {
+            const modal = document.getElementById('deleteModal');
+            modal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+            // Reset form
+            document.getElementById('understand-permanent').checked = false;
+            document.getElementById('understand-data').checked = false;
+            document.getElementById('password-confirm').value = '';
+            document.getElementById('feedback').value = '';
+        }
+
+        function confirmDelete() {
+            const understand1 = document.getElementById('understand-permanent').checked;
+            const understand2 = document.getElementById('understand-data').checked;
+            const password = document.getElementById('password-confirm').value;
+
+            if (!understand1 || !understand2) {
+                alert('Please confirm that you understand the consequences of account deletion.');
+                return;
+            }
+
+            if (!password) {
+                alert('Please enter your password to confirm.');
+                return;
+            }
+
+            if (password.length < 1) {
+                alert('Password is required.');
+                return;
+            }
+
+            // In a real implementation, this would send data to your backend
+            console.log('Account deletion confirmed');
+            console.log({
+                timestamp: new Date().toISOString(),
+                feedback: document.getElementById('feedback').value
+            });
+
+            // Show success message
+            closeDeleteModal();
+            alert('Account deletion request submitted. Please check your email for a confirmation link. You have 7 days to cancel this request.');
+        }
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Close modal when clicking outside
+        document.getElementById('deleteModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeDeleteModal();
+            }
+        });
+
+        // Close modal on Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeDeleteModal();
+            }
+        });
+    </script>
+</body>
+</html>
